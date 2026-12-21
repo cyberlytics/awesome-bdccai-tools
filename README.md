@@ -47,7 +47,7 @@ Hinweise:
 - [Security](#security)
 - [Privacy](#privacy)
 - [Appendix: More Free Student Stuff](#appendix-more-free-student-stuff)
-- [Schwesterseiten](#schwesterseiten)
+- [Appendix: Schwesterseiten](#appendix-schwesterseiten)
 - [Footer](#footer)
 
 <!-- tocstop -->
@@ -889,7 +889,7 @@ Datenexploration und Visualisierung:
 - [discount-for-student-dev](https://github.com/AchoArnold/discount-for-student-dev)
 - [A-to-Z-Resources-for-Students](https://github.com/dipakkr/A-to-Z-Resources-for-Students)
 
-## Schwesterseiten
+## Appendix: Schwesterseiten
 
 Wenn Sie kostenlose Lernmaterialen suchen, dann sind diese Teil meiner Schwesterseite [Digitaler Ressourcen-Pool Informatik/KI](https://github.com/cyberlytics/awesome-basics). Es gibt zusätzlich weitere Schwesterseiten von mir im Kontext Informatik/KI: [Abschlussarbeiten Informatik/KI](https://github.com/cyberlytics/awesome-thesis-tools), [Werkzeuge » Software-Engineering](https://github.com/cyberlytics/awesome-software-engineering-tools) und [Agentic Engineering](https://github.com/cyberlytics/awesome-6GL).
 
