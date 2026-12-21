@@ -795,6 +795,7 @@ Datenexploration und Visualisierung:
 		- Open Source: [Data Requests Generator](https://www.datarequests.org/generator/) ([Open Source](https://www.datarequests.org/open-source/))
 		- Juristisch: [Privacy ReClaim](https://www.privacyreclaim.com/)
 		- Abo: (€) [Mine](https://www.saymine.com/mineapp)
+		- Anti-Data-Broker (Open Source): **[f*ck data brokers](https://databrokers.dev/)** ([Source](https://github.com/gary23w/f-ck_data_brokers)): lokales Python-Tool für Lösch- und Opt-out-Anfragen, ohne Konto oder Abonnement
 		- Anti-Data-Broker (€): **[Incogni](https://incogni.com/)** ⭐, [DeleteMe](https://joindeleteme.com/), [IDX Consumer Protection](https://www.idx.us/privacy-identity-protection) (iOS-only: [Kanary](https://www.thekanary.com/))
 - Windows Privacy Hardening
 	- **[WPD](https://wpd.app/)**: Windows Privacy Dashboard ⭐ \[choco install wpd\], einfache Deaktivierung der Windows-Telemetrie, Verwendende Level "Standard"
